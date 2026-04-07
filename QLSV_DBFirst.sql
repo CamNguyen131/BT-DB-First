@@ -1,0 +1,14 @@
+CREATE DATABASE QLSV_DBFirst
+GO
+USE QLSV_DBFirst
+GO
+CREATE TABLE SinhVien (
+    MaSV INT IDENTITY(1,1) PRIMARY KEY,
+    TenSV NVARCHAR(100),
+    Tuoi INT,
+    Lop NVARCHAR(50)
+)
+INSERT INTO SinhVien (TenSV, Tuoi, Lop)
+VALUES 
+(N'Nguyen Thi Cam Nguyen', 20, N'CNTT1'),
+(N'Tran Thi B', 21, N'CNTT2')
